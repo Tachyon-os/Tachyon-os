@@ -16,7 +16,7 @@
 			<img src="https://img.shields.io/badge/JavaScript-1b1b1e?style=flat-square&logo=javascript&logoColor=ecebe7" alt="JavaScript">
 			<img src="https://img.shields.io/badge/Python-1b1b1e?style=flat-square&logo=python&logoColor=ecebe7" alt="Python">
 			<img src="https://img.shields.io/badge/Figma-1b1b1e?style=flat-square&logo=figma&logoColor=ecebe7" alt="Figma">
-			<img src="https://img.shields.io/badge/Claude-1b1b1e?style=flat-square&logo=claude&logoColor=ecebe7" alt="Claude">
+			<img src="https://img.shields.io/badge/Kotlin-1b1b1e?style=flat-square&logo=kotlin&logoColor=ecebe7" alt="Kotlin">
 		</td>
 	</tr>
 </table>
