@@ -1,5 +1,3 @@
-<img src="assets/hero.svg" alt="Tachyon. If I can customize it, I'll do it. A fan of paint chips in the accent colors of ten Discord themes" width="100%">
-
 ### About
 
 <table>
